@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المبرمج فادي مرزق | Portfolio</title>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS STYLE --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background-color: #020617; color: #f8fafc; overflow-x: hidden; scroll-behavior: smooth; }
+
+        /* الهيدر والبروفايل */
+        header {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #020617 100%);
+            padding: 20px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            margin-bottom: 20px;
+            object-fit: cover;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+        }
+
+        .hero-content h1 { font-size: 2.8rem; font-weight: 900; margin-bottom: 10px; }
+        .highlight { color: #38bdf8; text-shadow: 0 0 15px rgba(56, 189, 248, 0.4); }
+        .hero-content p { color: #94a3b8; font-size: 1.1rem; max-width: 300px; margin: 0 auto; }
+
+        /* قسم اللغات */
+        .section-title { text-align: center; margin: 50px 0 30px; color: #38bdf8; font-size: 1.8rem; }
+        .skills-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0 20px; }
+        .skill-tag { background: #1e293b; padding: 8px 15px; border-radius: 10px; border: 1px solid #334155; font-size: 0.8rem; font-weight: bold; }
+
+        /* المشاريع */
+        .projects-grid { display: grid; grid-template-columns: 1fr; gap: 25px; padding: 20px; }
+        .project-card {
+            background: #0f172a;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #1e293b;
+            transition: 0.3s;
+        }
+        .project-image { width: 100%; height: 160px; object-fit: cover; border-bottom: 2px solid #38bdf8; }
+        .project-info { padding: 20px; }
+        .project-info h3 { font-size: 1.3rem; margin-bottom: 10px; color: #f1f5f9; }
+        .project-info p { color: #94a3b8; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px; }
+        
+        .project-btn {
+            display: block;
+            background: linear-gradient(90deg, #38bdf8, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.2);
+        }
+
+        /* التواصل الاجتماعي */
+        .social-section { padding: 40px 20px; }
+        .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .social-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            background: #1e293b;
+            border-radius: 15px;
+            text-decoration: none;
+            color: white;
+            font-size: 0.8rem;
+            border: 1px solid #334155;
+        }
+        .social-btn i { font-size: 1.5rem; margin-bottom: 8px; }
+        .fb { color: #1877F2; } .ig { color: #e4405f; } .wa { color: #25D366; } .em { color: #ea4335; }
+
+        /* Responsive */
+        @media (min-width: 768px) {
+            body { max-width: 450px; margin: 0 auto; border-left: 1px solid #1e293b; border-right: 1px solid #1e293b; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/150/020617/38bdf8?text=Fady+Merzk" alt="فادي مرزق" class="profile-img" data-aos="zoom-in">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>المبرمج <span class="highlight">فادي مرزق</span></h1>
+            <p>خبير في تصميم وتطوير مواقع الويب المتكاملة</p>
+        </div>
+    </header>
+
+    <h2 class="section-title" data-aos="fade-up">المهارات واللغات</h2>
+    <div class="skills-container">
+        <div class="skill-tag" data-aos="flip-up">HTML5</div>
+        <div class="skill-tag" data-aos="flip-up" data-aos-delay="100">CSS3</div>
+        <div class="skill-tag" data-aos="flip-up" data-aos-delay="200">JavaScript</div>
+        <div class="skill-tag" data-aos="flip-up" data-aos-delay="300">Command Line</div>
+    </div>
+
+    <h2 class="section-title" data-aos="fade-up">معرض أعمالي</h2>
+    <div class="projects-grid">
+        
+        <div class="project-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&q=80" class="project-image">
+            <div class="project-info">
+                <h3>Breath Sounds of Nature</h3>
+                <p>موقع يوفر تجربة استرخاء فريدة مع أصوات الطبيعة الخلابة لتخفيف التوتر.</p>
+                <a href="https://fady-boob.github.io/Breath-Sounds-of-Nature/" class="project-btn">الدخول إلى الموقع</a>
+            </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1519114056088-b877fe073a5e?w=500&q=80" class="project-image">
+            <div class="project-info">
+                <h3>Piracy Path</h3>
+                <p>مغامرة تفاعلية في عالم القراصنة، تجمع بين التصميم المبتكر والتشويق.</p>
+                <a href="https://fady-boob.github.io/Piracy-path-/" class="project-btn">الدخول إلى الموقع</a>
+            </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&q=80" class="project-image">
+            <div class="project-info">
+                <h3>Fady Hacker Terminal</h3>
+                <p>محاكي لنظام الاختراق والأوامر البرمجية، يعرض مهارات التعامل مع الكود والـ Linux.</p>
+                <a href="https://fadymerzk-cmd.github.io/Fady_hacker./" class="project-btn">الدخول إلى الموقع</a>
+            </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=500&q=80" class="project-image">
+            <div class="project-info">
+                <h3>Lucky Melomakarona</h3>
+                <p>تطبيق ويب خفيف للمرح واختبار الحظ بتصميم عصري وألوان جذابة.</p>
+                <a href="https://lucky-melomakarona-291ca7.netlify.app/" class="project-btn">الدخول إلى الموقع</a>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="section-title" data-aos="fade-up">تواصل معي</h2>
+    <div class="social-section">
+        <div class="social-grid">
+            <a href="https://www.facebook.com/share/1HBTheAUfS/" class="social-btn"><i class="fab fa-facebook fb"></i>فيسبوك</a>
+            <a href="https://www.instagram.com/fadyf.d?igsh=MTBvYTBkOXF4OGFyNg==" class="social-btn"><i class="fab fa-instagram ig"></i>إنستغرام</a>
+            <a href="https://wa.me/qr/J4ARFCQVAGB6J1" class="social-btn"><i class="fab fa-whatsapp wa"></i>واتساب</a>
+            <a href="mailto:vxjcbxjchfg@gmail.com" class="social-btn"><i class="fas fa-envelope em"></i>البريد</a>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 40px; color: #475569; font-size: 0.8rem;">
+        تم التطوير بواسطة فادي مرزق &copy; 2024
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 50 });
+    </script>
+</body>
+</html>
